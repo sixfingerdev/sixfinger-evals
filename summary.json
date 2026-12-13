@@ -1,0 +1,112 @@
+{
+  "model": "sixfinger-1.0",
+  "generated_utc": "2026-12-13",
+  "suites": [
+    {
+      "suite": "terminal_bench_2",
+      "file": "results/terminal_bench_2.jsonl",
+      "total": 8,
+      "passed": 6,
+      "score_pct": 75.0
+    },
+    {
+      "suite": "swebench_verified",
+      "file": "results/swebench_verified.jsonl",
+      "total": 4,
+      "passed": 2,
+      "score_pct": 50.0
+    },
+    {
+      "suite": "aime_2024",
+      "file": "results/aime_2024.jsonl",
+      "total": 10,
+      "passed": 10,
+      "score_pct": 100.0
+    },
+    {
+      "suite": "supergpqa",
+      "file": "results/supergpqa.jsonl",
+      "total": 16,
+      "passed": 15,
+      "score_pct": 93.8
+    },
+    {
+      "suite": "math500",
+      "file": "results/math500.jsonl",
+      "total": 10,
+      "passed": 9,
+      "score_pct": 90.0
+    },
+    {
+      "suite": "humanevalplus",
+      "file": "results/humanevalplus.jsonl",
+      "total": 10,
+      "passed": 10,
+      "score_pct": 100.0
+    },
+    {
+      "suite": "mmlu_pro",
+      "file": "results/mmlu_pro.jsonl",
+      "total": 16,
+      "passed": 16,
+      "score_pct": 100.0
+    },
+    {
+      "suite": "frames",
+      "file": "results/frames.jsonl",
+      "total": 10,
+      "passed": 5,
+      "score_pct": 50.0
+    },
+    {
+      "suite": "longbench_v2",
+      "file": "results/longbench_v2.jsonl",
+      "total": 6,
+      "passed": 4,
+      "score_pct": 66.7
+    },
+    {
+      "suite": "longbench_4m9_archive",
+      "file": "results/longbench_4m9_archive.jsonl",
+      "total": 8,
+      "passed": 5,
+      "score_pct": 62.5
+    },
+    {
+      "suite": "repobench_py",
+      "file": "results/repobench_py.jsonl",
+      "total": 10,
+      "passed": 3,
+      "score_pct": 30.0
+    },
+    {
+      "suite": "hle_diamond_sample10",
+      "file": "results/hle_diamond_sample10.jsonl",
+      "total": 10,
+      "passed": 1,
+      "score_pct": 10.0
+    },
+    {
+      "suite": "aa_omniscience_v1_1_sample100",
+      "file": "results/aa_omniscience_v1_1_sample100.jsonl",
+      "total": 100,
+      "correct": 16,
+      "abstained": 56,
+      "wrong": 28,
+      "accuracy_pct": 16.0,
+      "hallucination_rate_pct": 33.33,
+      "net_score": -12.0
+    },
+    {
+      "suite": "aa_omniscience_v1_1_swe20",
+      "file": "results/aa_omniscience_v1_1_swe20.jsonl",
+      "total": 20,
+      "correct": 8,
+      "abstained": 7,
+      "wrong": 5,
+      "accuracy_pct": 40.0,
+      "hallucination_rate_pct": 41.67,
+      "net_score": 15.0
+    }
+  ]
+}
