@@ -1,0 +1,4 @@
+{"model": "sixfinger-1.0", "suite": "swebench_verified", "id": "django__django-14725", "difficulty": "15 min - 1 hour", "passed": false, "turns": 16, "patch_len": 0, "wall_sec": 302.22}
+{"model": "sixfinger-1.0", "suite": "swebench_verified", "id": "django__django-14771", "difficulty": "15 min - 1 hour", "passed": false, "turns": 16, "patch_len": 634, "wall_sec": 133.53}
+{"model": "sixfinger-1.0", "suite": "swebench_verified", "id": "django__django-14787", "difficulty": "<15 min fix", "passed": true, "turns": 16, "patch_len": 1037, "wall_sec": 295.55}
+{"model": "sixfinger-1.0", "suite": "swebench_verified", "id": "django__django-14915", "difficulty": "<15 min fix", "passed": true, "turns": 16, "patch_len": 402, "wall_sec": 65.45}

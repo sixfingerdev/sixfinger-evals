@@ -1,0 +1,16 @@
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 1592, "domain": "", "gold": "C", "prediction": "C", "passed": true, "wall_sec": 47.55}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 1593, "domain": "", "gold": "D", "prediction": "D", "passed": true, "wall_sec": 27.87}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 70, "domain": "", "gold": "I", "prediction": "I", "passed": true, "wall_sec": 20.66}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 71, "domain": "", "gold": "F", "prediction": "F", "passed": true, "wall_sec": 21.41}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 7683, "domain": "", "gold": "A", "prediction": "A", "passed": true, "wall_sec": 14.59}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 7684, "domain": "", "gold": "I", "prediction": "I", "passed": true, "wall_sec": 29.47}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 9189, "domain": "", "gold": "J", "prediction": "J", "passed": true, "wall_sec": 26.54}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 9190, "domain": "", "gold": "F", "prediction": "F", "passed": true, "wall_sec": 26.2}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 4632, "domain": "", "gold": "G", "prediction": "G", "passed": true, "wall_sec": 39.4}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 4633, "domain": "", "gold": "C", "prediction": "C", "passed": true, "wall_sec": 31.03}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 3120, "domain": "", "gold": "J", "prediction": "J", "passed": true, "wall_sec": 10.43}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 3121, "domain": "", "gold": "B", "prediction": "B", "passed": true, "wall_sec": 10.48}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 6161, "domain": "", "gold": "B", "prediction": "B", "passed": true, "wall_sec": 23.1}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 6162, "domain": "", "gold": "A", "prediction": "A", "passed": true, "wall_sec": 7.93}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 10710, "domain": "", "gold": "J", "prediction": "J", "passed": true, "wall_sec": 33.36}
+{"model": "sixfinger-1.0", "suite": "mmlu_pro", "id": 10711, "domain": "", "gold": "E", "prediction": "E", "passed": true, "wall_sec": 19.6}

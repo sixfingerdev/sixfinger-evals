@@ -1,0 +1,10 @@
+{"model": "sixfinger-1.0", "suite": "frames", "id": 0, "gold": "Jane Ballou", "prediction": "\\text{Abigail Harmon}", "passed": false, "wall_sec": 263.16}
+{"model": "sixfinger-1.0", "suite": "frames", "id": 1, "gold": "37th", "prediction": "About 21st–22nd tallest (roughly 20 buildings in NYC exceed 823 ft, so a \"Bronte Tower\" of 823 ft—Jane Eyre's Dewey number 823—would rank in the low 20s, around 21st place).", "passed": false, "wall_sec": 178.72}
+{"model": "sixfinger-1.0", "suite": "frames", "id": 2, "gold": "87", "prediction": "\\text{No number of years works — the premise is false. The U.S. Capitol is in Washington, D.C., a federal district, not a state, so no extension of Punxsutawney Phil's canonical life (b. 1887, predicting in Pennsylvania) could ever place a Groundhog Day prediction \"in the same state as the U.S. Capitol.\"}", "passed": false, "wall_sec": 199.17}
+{"model": "sixfinger-1.0", "suite": "frames", "id": 3, "gold": "France", "prediction": "France", "passed": true, "wall_sec": 187.18}
+{"model": "sixfinger-1.0", "suite": "frames", "id": 4, "gold": "Jens Kidman", "prediction": "Tomas Lindberg", "passed": false, "wall_sec": 84.89}
+{"model": "sixfinger-1.0", "suite": "frames", "id": 5, "gold": "506000", "prediction": "506{,}000", "passed": true, "wall_sec": 225.05}
+{"model": "sixfinger-1.0", "suite": "frames", "id": 6, "gold": "Mendelevium is named after Dmitri Mendeleev.", "prediction": "\\text{Dmitri Mendeleev — mendelevium (Z = 101), nine above Klaproth's 1789 uranium (Z = 92)}", "passed": true, "wall_sec": 237.24}
+{"model": "sixfinger-1.0", "suite": "frames", "id": 7, "gold": "2", "prediction": "Three", "passed": false, "wall_sec": 293.87}
+{"model": "sixfinger-1.0", "suite": "frames", "id": 8, "gold": "4", "prediction": "4", "passed": true, "wall_sec": 296.11}
+{"model": "sixfinger-1.0", "suite": "frames", "id": 9, "gold": "The Battle of Hastings.", "prediction": "\\text{The Norman Conquest of England / Battle of Hastings (1066), immortalized in the Bayeux Tapestry}", "passed": true, "wall_sec": 143.12}

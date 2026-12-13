@@ -1,0 +1,6 @@
+{"model": "sixfinger-1.0", "suite": "longbench_v2", "id": "0:66fcffd9bb02136c067c94c5", "domain": "Long In-context Learning", "token_est": 250142, "gold": "D", "prediction": "D", "passed": true, "wall_sec": 95.85}
+{"model": "sixfinger-1.0", "suite": "longbench_v2", "id": "2:66f94f9ebb02136c067c4fde", "domain": "Multi-Document QA", "token_est": 501874, "gold": "D", "prediction": "B", "passed": false, "wall_sec": 107.63}
+{"model": "sixfinger-1.0", "suite": "longbench_v2", "id": "4:66ebed525a08c7b9b35e1cb4", "domain": "Single-Document QA", "token_est": 24733, "gold": "B", "prediction": "A", "passed": false, "wall_sec": 46.55}
+{"model": "sixfinger-1.0", "suite": "longbench_v2", "id": "5:670aac92bb02136c067d218a", "domain": "Single-Document QA", "token_est": 140312, "gold": "D", "prediction": "D", "passed": true, "wall_sec": 163.6}
+{"model": "sixfinger-1.0", "suite": "longbench_v2", "id": "7:66fa208bbb02136c067c5fc1", "domain": "Code Repository Understanding", "token_est": 483107, "gold": "B", "prediction": "B", "passed": true, "wall_sec": 67.52}
+{"model": "sixfinger-1.0", "suite": "longbench_v2", "id": "10:66ec56dd821e116aacb1cd0e", "domain": "Code Repository Understanding", "token_est": 1061947, "gold": "C", "prediction": "C", "passed": true, "wall_sec": 46.86}

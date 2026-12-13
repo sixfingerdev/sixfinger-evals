@@ -1,0 +1,8 @@
+{"model": "sixfinger-1.0", "suite": "terminal_bench_2", "id": "count-dataset-tokens", "passed": true, "reward": 1, "turns": 16, "wall_sec": 541.38}
+{"model": "sixfinger-1.0", "suite": "terminal_bench_2", "id": "build-cython-ext", "passed": false, "reward": 0, "turns": 16, "wall_sec": 359.32}
+{"model": "sixfinger-1.0", "suite": "terminal_bench_2", "id": "hf-model-inference", "passed": true, "reward": 1, "turns": 12, "wall_sec": 344.3}
+{"model": "sixfinger-1.0", "suite": "terminal_bench_2", "id": "git-leak-recovery", "passed": true, "reward": 1, "turns": 11, "wall_sec": 240.94}
+{"model": "sixfinger-1.0", "suite": "terminal_bench_2", "id": "db-wal-recovery", "passed": true, "reward": 1, "turns": 9, "wall_sec": 361.59}
+{"model": "sixfinger-1.0", "suite": "terminal_bench_2", "id": "constraints-scheduling", "passed": true, "reward": 1, "turns": 9, "wall_sec": 352.57}
+{"model": "sixfinger-1.0", "suite": "terminal_bench_2", "id": "sparql-university", "passed": true, "reward": 1, "turns": 16, "wall_sec": 457.87}
+{"model": "sixfinger-1.0", "suite": "terminal_bench_2", "id": "dna-insert", "passed": false, "reward": 0, "turns": 16, "wall_sec": 642.14}

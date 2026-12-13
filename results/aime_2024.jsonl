@@ -1,0 +1,10 @@
+{"model": "sixfinger-1.0", "suite": "aime_2024", "id": 64, "domain": "", "gold": "110", "prediction": "110", "passed": true, "wall_sec": 83.99}
+{"model": "sixfinger-1.0", "suite": "aime_2024", "id": 66, "domain": "", "gold": "721", "prediction": "721", "passed": true, "wall_sec": 154.9}
+{"model": "sixfinger-1.0", "suite": "aime_2024", "id": 69, "domain": "", "gold": "116", "prediction": "116", "passed": true, "wall_sec": 27.75}
+{"model": "sixfinger-1.0", "suite": "aime_2024", "id": 70, "domain": "", "gold": "104", "prediction": "104", "passed": true, "wall_sec": 263.61}
+{"model": "sixfinger-1.0", "suite": "aime_2024", "id": 73, "domain": "", "gold": "197", "prediction": "197", "passed": true, "wall_sec": 201.58}
+{"model": "sixfinger-1.0", "suite": "aime_2024", "id": 74, "domain": "", "gold": "480", "prediction": "480", "passed": true, "wall_sec": 97.71}
+{"model": "sixfinger-1.0", "suite": "aime_2024", "id": 79, "domain": "", "gold": "321", "prediction": "321", "passed": true, "wall_sec": 46.22}
+{"model": "sixfinger-1.0", "suite": "aime_2024", "id": 84, "domain": "", "gold": "33", "prediction": "33", "passed": true, "wall_sec": 65.11}
+{"model": "sixfinger-1.0", "suite": "aime_2024", "id": 87, "domain": "", "gold": "699", "prediction": "699", "passed": true, "wall_sec": 109.59}
+{"model": "sixfinger-1.0", "suite": "aime_2024", "id": 88, "domain": "", "gold": "127", "prediction": "127", "passed": true, "wall_sec": 198.04}

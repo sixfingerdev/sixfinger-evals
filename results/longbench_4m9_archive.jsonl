@@ -1,0 +1,8 @@
+{"model": "sixfinger-1.0", "suite": "longbench_4m9_archive", "id": "1:66f36490821e116aacb2cc22", "domain": "Single-Document QA", "token_est": null, "gold": "D", "prediction": "B", "passed": false, "wall_sec": 39.36}
+{"model": "sixfinger-1.0", "suite": "longbench_4m9_archive", "id": "3:6723a1ccbb02136c067d70b3", "domain": "Single-Document QA", "token_est": null, "gold": "D", "prediction": "D", "passed": true, "wall_sec": 80.2}
+{"model": "sixfinger-1.0", "suite": "longbench_4m9_archive", "id": "4:66ebed525a08c7b9b35e1cb4", "domain": "Single-Document QA", "token_est": null, "gold": "B", "prediction": "A", "passed": false, "wall_sec": 33.92}
+{"model": "sixfinger-1.0", "suite": "longbench_4m9_archive", "id": "6:671b3cabbb02136c067d5252", "domain": "Long-dialogue History Understanding", "token_est": null, "gold": "B", "prediction": "B", "passed": true, "wall_sec": 47.71}
+{"model": "sixfinger-1.0", "suite": "longbench_4m9_archive", "id": "8:66ec0c4c821e116aacb1994a", "domain": "Multi-Document QA", "token_est": null, "gold": "D", "prediction": "D", "passed": true, "wall_sec": 82.34}
+{"model": "sixfinger-1.0", "suite": "longbench_4m9_archive", "id": "9:66f920d8bb02136c067c4b81", "domain": "Single-Document QA", "token_est": null, "gold": "C", "prediction": "C", "passed": true, "wall_sec": 57.49}
+{"model": "sixfinger-1.0", "suite": "longbench_4m9_archive", "id": "11:6725dc28bb02136c067d8555", "domain": "Long In-context Learning", "token_est": null, "gold": "D", "prediction": "D", "passed": true, "wall_sec": 41.8}
+{"model": "sixfinger-1.0", "suite": "longbench_4m9_archive", "id": "13:670cf1c0bb02136c067d26e5", "domain": "Single-Document QA", "token_est": null, "gold": "A", "prediction": "B", "passed": false, "wall_sec": 153.19}

@@ -1,0 +1,16 @@
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "4f3e7e91fb0340989b1fef4188f602be", "domain": "", "gold": "H", "prediction": "H", "passed": true, "wall_sec": 29.79}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "c1438739695847fdbf993cbc4725c114", "domain": "", "gold": "F", "prediction": "F", "passed": true, "wall_sec": 44.13}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "e9b7867ba53a470d973b5d8eab1690b9", "domain": "", "gold": "F", "prediction": "A", "passed": false, "wall_sec": 70.16}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "b4fbaecc4a764ac4ab6d58be984fee6e", "domain": "", "gold": "E", "prediction": "E", "passed": true, "wall_sec": 164.75}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "ab430ac3f18e4e02a2cb3f35498c6b30", "domain": "", "gold": "A", "prediction": "A", "passed": true, "wall_sec": 48.41}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "58afd33ef5d24b3bb7d214b9cdb5db0d", "domain": "", "gold": "J", "prediction": "J", "passed": true, "wall_sec": 131.58}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "dd5c689ddaa44801ab257eeb343ec9fb", "domain": "", "gold": "D", "prediction": "D", "passed": true, "wall_sec": 41.07}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "e1825d70c5844c22933087eafa89e39c", "domain": "", "gold": "J", "prediction": "J", "passed": true, "wall_sec": 34.77}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "7bb5b75fb6734448b58692e63d74c9dd", "domain": "", "gold": "E", "prediction": "E", "passed": true, "wall_sec": 49.32}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "eb16cc9cbefa4aab8436048518fe4a45", "domain": "", "gold": "D", "prediction": "D", "passed": true, "wall_sec": 42.54}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "2e1e20e20e80462987f434d4e88dcfb5", "domain": "", "gold": "J", "prediction": "J", "passed": true, "wall_sec": 152.08}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "d120fbfe778b4f6f8a1c19a5de2cf1dd", "domain": "", "gold": "J", "prediction": "J", "passed": true, "wall_sec": 39.15}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "91272d43fb6241debaebe56c35fb18b3", "domain": "", "gold": "J", "prediction": "J", "passed": true, "wall_sec": 23.85}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "386993f5b52a49dcbeed71e1bd32ccc8", "domain": "", "gold": "I", "prediction": "I", "passed": true, "wall_sec": 41.23}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "e4c6ca0f0aed4ab5b4bbc6930be92674", "domain": "", "gold": "A", "prediction": "A", "passed": true, "wall_sec": 74.41}
+{"model": "sixfinger-1.0", "suite": "supergpqa", "id": "3974fd7cec5d4c2688c68626f0d39c00", "domain": "", "gold": "A", "prediction": "A", "passed": true, "wall_sec": 42.25}
