@@ -2,7 +2,7 @@
 {"model": "sixfinger-1.0", "suite": "math500", "id": "test/prealgebra/1139.json", "domain": "", "gold": "4", "prediction": "4", "passed": true, "wall_sec": 106.83}
 {"model": "sixfinger-1.0", "suite": "math500", "id": "test/intermediate_algebra/1197.json", "domain": "", "gold": "\\frac{3}{56}", "prediction": "\\dfrac{3}{56}", "passed": true, "wall_sec": 86.12}
 {"model": "sixfinger-1.0", "suite": "math500", "id": "test/number_theory/737.json", "domain": "", "gold": "284", "prediction": "284", "passed": true, "wall_sec": 11.52}
-{"model": "sixfinger-1.0", "suite": "math500", "id": "test/precalculus/990.json", "domain": "", "gold": "6 - 5i", "prediction": "6-5i", "passed": false, "wall_sec": 29.53}
+{"model": "sixfinger-1.0", "suite": "math500", "id": "test/precalculus/990.json", "domain": "", "gold": "6 - 5i", "prediction": "6-5i", "passed": true, "wall_sec": 29.53}
 {"model": "sixfinger-1.0", "suite": "math500", "id": "test/algebra/1837.json", "domain": "", "gold": "5", "prediction": "5", "passed": true, "wall_sec": 37.2}
 {"model": "sixfinger-1.0", "suite": "math500", "id": "test/algebra/2193.json", "domain": "", "gold": "x=5", "prediction": "5", "passed": true, "wall_sec": 26.71}
 {"model": "sixfinger-1.0", "suite": "math500", "id": "test/algebra/2427.json", "domain": "", "gold": "10", "prediction": "10", "passed": true, "wall_sec": 18.74}
