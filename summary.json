@@ -1,6 +1,6 @@
 {
   "model": "sixfinger-1.0",
-  "generated_utc": "2026-12-15",
+  "generated_utc": "2026-12-16",
   "suites": [
     {
       "suite": "terminal_bench_2",
@@ -62,8 +62,8 @@
       "suite": "longbench_v2",
       "file": "results/longbench_v2.jsonl",
       "total": 6,
-      "passed": 4,
-      "score_pct": 66.7
+      "passed": 5,
+      "score_pct": 83.3
     },
     {
       "suite": "longbench_4m9_archive",
@@ -90,12 +90,12 @@
       "suite": "aa_omniscience_v1_1_sample100",
       "file": "results/aa_omniscience_v1_1_sample100.jsonl",
       "total": 100,
-      "correct": 25,
-      "abstained": 55,
-      "wrong": 20,
-      "accuracy_pct": 25.0,
-      "hallucination_rate_pct": 26.67,
-      "net_score": 5.0
+      "correct": 22,
+      "abstained": 62,
+      "wrong": 16,
+      "accuracy_pct": 22.0,
+      "hallucination_rate_pct": 20.51,
+      "net_score": 6.0
     },
     {
       "suite": "aa_omniscience_v1_1_swe20",
